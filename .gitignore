@@ -1,0 +1,15 @@
+# PlatformIO build files
+.pio/
+.vscode/
+
+# Compiled binaries
+*.bin
+*.elf
+
+# Local secrets / Wi-Fi config
+include/secrets.h
+config.local.h
+
+# OS files
+.DS_Store
+Thumbs.db
